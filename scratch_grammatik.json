@@ -1,0 +1,2678 @@
+[
+  [
+    "",
+    "MV: Modal Verb\n\n    NS: Nebensatz\n\n    HS: Hauptsatz",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Personal Pronomen",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "Nominativ",
+    "Akkusativ",
+    "Dativ",
+    "Genetiv",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "I",
+    "ich",
+    "mich = me",
+    "mir = to me",
+    "meiner = of me",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "you (inf.)",
+    "du",
+    "dich = you",
+    "dir = to you",
+    "deiner = of you",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "he/she/it",
+    "er/sie/es",
+    "ihn/sie/es =\n  him/her/it",
+    "ihm/ihr/ihm = to\n  him/her/it",
+    "seiner/ ihrer /\n  seiner = of him/her/it",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "we",
+    "wir",
+    "uns = us",
+    "uns = to us",
+    "unser = of us",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "you (pl.,inf.)",
+    "ihr",
+    "euch = you (inf.) all",
+    "euch = to you (inf.)\n  all",
+    "euer = of you (inf.)\n  all",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "you (form.)/they",
+    "Sie/sie",
+    "Sie/sie = you",
+    "Ihnen/ihnen = to you",
+    "Ihrer/ihrer = of you\n  (form.)/them",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Bestimmtes /\n  Unbestimmtes Wort",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "Remarks",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "der / ein",
+    "die / eine",
+    "das / ein",
+    "die / keine",
+    "R-E-S-E",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "den / einen",
+    "die / eine",
+    "das / ein",
+    "die / keine",
+    "N-E-S-E",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "dem / einem",
+    "der / einer",
+    "dem / einem",
+    "der / keinen",
+    "M-ER - M-ER",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Genetiv",
+    "des / eines",
+    "der / einer",
+    "des / eines",
+    "der / keiner",
+    "S-ER - S-ER",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Adjektiv Deklanation\n  (mit bestimmten artikel der/die/das)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "-e",
+    "-e",
+    "-e",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "-en",
+    "-e",
+    "-e",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "-en",
+    "-en",
+    "-en",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Genetiv",
+    "-en",
+    "-en",
+    "-en",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Adjektiv Deklanation\n  (mit unbestimmten artikel ein/eine/ein)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "-er",
+    "-e",
+    "-es",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "-en",
+    "-e",
+    "-es",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "-en",
+    "-en",
+    "-en",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Genetiv",
+    "-en",
+    "-en",
+    "-er",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Adjektiv Deklanation\n  (ohne artikel)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "-er",
+    "-e",
+    "-es",
+    "-e",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "-en",
+    "-e",
+    "-es",
+    "-e",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "-em",
+    "-er",
+    "-em",
+    "-en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Genetiv",
+    "-en",
+    "-er",
+    "-en",
+    "-er",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Examples of Adjektiv Deklanation",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Case",
+    "Type",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "Kein Adjektiv",
+    "Der/Ein          Mann\n  liest.",
+    "Die/Eine         Frau lacht.",
+    "Das/Ein           Kind spielt.",
+    "Die/Keine        Kinder singen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "bestimmte Artikel",
+    "Der   \n  kleine   Mann liest.",
+    "Die       kleine Frau lacht.",
+    "Das   \n  kleine    Kind spielt.",
+    "Die      kleinen  Kinder singen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "unbestimmte Artikel",
+    "Ein     kleiner  Mann liest.",
+    "Eine    \n  kleine Frau\n  lacht.",
+    "Ein     kleines  Kind spielt.",
+    "Kleine   Kinder singen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Negation/Pers.\n  Pron.",
+    "Kein   kleiner  Mann liest.",
+    "Keine  \n  kleine Frau\n  lacht.",
+    "Kein   kleines  Kind spielt.",
+    "Keine \n  kleinen Kinder\n  singen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Kein Artikel",
+    "Kleiner  Mann liest.",
+    "Kleine Frau lacht.",
+    "Kleines  Kind spielt.",
+    "Kleine   Kinder singen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "Kein Adjektiv",
+    "Ich sehe den/einen        Mann.",
+    "Ich\n  kenne die/eine       Frau.",
+    "Ich\n  habe das/ein        Kind.",
+    "Ich\n  sehe die/keine        Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "bestimmte Artikel",
+    "Ich sehe den      kleinen Mann.",
+    "Ich kenne die    \n  kleine Frau.",
+    "Ich habe das \n  kleine   Kind.",
+    "Ich sehe die    \n  kleinen Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "unbestimmte Artikel",
+    "Ich sehe einen   kleinen Mann.",
+    "Ich kenne eine  \n  kleine Frau.",
+    "Ich habe ein   kleines Kind.",
+    "Ich sehe            kleine    Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Negation/Pers.\n  Pron.",
+    "Ich sehe keinen kleinen\n  Mann.",
+    "Ich kenne keine kleine Frau.",
+    "Ich habe kein kleines\n  Kind.",
+    "Ich sehe keine kleinen  Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Kein Artikel",
+    "Ich sehe              kleinen Mann.",
+    "Ich kenne            kleine Frau.",
+    "Ich habe          kleines Kind.",
+    "Ich sehe            kleine    Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "Kein Adjektiv",
+    "Ich helfe dem/einem       Mann.",
+    "Ich\n  danke der/einer         Frau.",
+    "Ich\n  gebe dem/einem       Kind etwas.",
+    "Ich\n  erzähle den/keinen      Kindern etwas.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "bestimmte Artikel",
+    "Ich helfe dem      kleinen Mann.",
+    "Ich\n  danke der      kleinen Frau.",
+    "Ich\n  gebe dem      kleinen Kind etwas.",
+    "Ich\n  erzähle den      kleinen Kindern\n  etwas.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "unbestimmte Artikel",
+    "Ich helfe einem  \n  kleinen Mann.",
+    "Ich\n  danke einer   kleinen Frau.",
+    "Ich\n  gebe einem   kleinen Kind etwas.",
+    "Ich\n  erzähle              kleinen Kindern etwas.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Negation/Pers.\n  Pron.",
+    "Ich helfe keinem kleinen\n  Mann.",
+    "Ich\n  danke keiner kleinen Frau.",
+    "Ich\n  gebe keinem kleinen Kind etwas.",
+    "Ich\n  erzähle keinen kleinen Kindern.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Kein Artikel",
+    "Ich helfe               kleinem Mann.",
+    "Ich\n  danke             kleiner Frau.",
+    "Ich\n  gebe               kleinem Kind etwas.",
+    "Ich\n  erzähle              kleinen Kindern etwas.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Genetiv",
+    "Kein Adjektiv",
+    "Das Auto des                   Mannes.",
+    "Das\n  Kleid der                   Frau.",
+    "Das\n  Spielzeug des                   Kindes.",
+    "Die\n  Schule der                   Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "bestimmte Artikel",
+    "Das Auto des      kleinen Mannes.",
+    "Das\n  Kleid der      kleinen Frau.",
+    "Das\n  Spielzeug des      kleinen Kindes.",
+    "Die\n  Schule der      kleinen Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "unbestimmte Artikel",
+    "Das Auto eines  \n  kleinen Mannes.",
+    "Das\n  Kleid einer   kleinen Frau.",
+    "Das\n  Spielzeug eines   kleinen Kindes.",
+    "Die\n  Schule             kleiner Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Negation/Pers.\n  Pron.",
+    "Das Auto keines kleinen Mannes.",
+    "Das\n  Kleid keiner kleinen Frau.",
+    "Das\n  Spielzeug keines kleinen Kindes.",
+    "Die\n  Schule keiner kleinen Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Kein Artikel",
+    "Das Auto              kleinen Mannes.",
+    "Das\n  Kleid              kleiner Frau.",
+    "Das\n  Spielzeug              kleinen Kindes.",
+    "Die\n  Schule              kleiner Kinder.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Hinweis: zwei, drei, vier, usw. folgen den Regeln des 'Ein' Satzes",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Personal Pronomen Adjektiv Deklanation",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "mein",
+    "meine",
+    "mein",
+    "meine",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "dein",
+    "deine",
+    "dein",
+    "deine",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "er/es",
+    "sein",
+    "seine",
+    "sein",
+    "seine",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "sie/sie",
+    "ihr",
+    "ihre",
+    "ihr",
+    "ihre",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "wir",
+    "unser",
+    "unsere",
+    "unser",
+    "unsere",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ihr",
+    "euer",
+    "eure",
+    "euer",
+    "eure",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Sie",
+    "Ihr",
+    "Ihre",
+    "Ihr",
+    "Ihre",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "meinen",
+    "meine",
+    "mein",
+    "meine",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "deinen",
+    "deine",
+    "dein",
+    "deine",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "er/es",
+    "seinen",
+    "seine",
+    "sein",
+    "seine",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "sie/sie",
+    "ihren",
+    "ihre",
+    "ihr",
+    "ihre",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "wir",
+    "unseren",
+    "unsere",
+    "unser",
+    "unsere",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ihr",
+    "eueren",
+    "eure",
+    "euer",
+    "eure",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Sie",
+    "Ihren",
+    "Ihre",
+    "Ihr",
+    "Ihre",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "meinem",
+    "meiner",
+    "meinem",
+    "meinen (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "deinem",
+    "deiner",
+    "deinem",
+    "deinen (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "er/es",
+    "seinem",
+    "seiner",
+    "seinem",
+    "seinen (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "sie/sie",
+    "ihrem",
+    "ihrer",
+    "ihrem",
+    "ihren (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "wir",
+    "unserem",
+    "unserer",
+    "unserem",
+    "unseren (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ihr",
+    "euerem",
+    "eurer",
+    "euerem",
+    "euren\n  (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Sie",
+    "Ihrem",
+    "Ihrer",
+    "Ihrem",
+    "Ihren (+n)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Tenses in German",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "German Tense",
+    "English\n  Tense",
+    "Examples",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Präsens",
+    "Present\n  Simple / Present Continuous",
+    "Ich\n  arbeite im Büro. (I work/am working in the office)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Perfekt",
+    "Present\n  Perfect (spoken past)",
+    "Ich\n  habe gestern gearbeitet. (I [have] worked yesterday)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Präteritum",
+    "Simple\n  Past (written / formal)",
+    "Ich\n  arbeitete gestern. (I worked yesterday)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plusquamperfekt",
+    "Past\n  Perfect",
+    "Ich\n  hatte gearbeitet, bevor er kam. (I had worked before he came)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Futur I",
+    "Future\n  Simple",
+    "Ich\n  werde morgen arbeiten. (I will work tomorrow)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Futur II",
+    "Future\n  Perfect",
+    "Ich\n  werde bis morgen gearbeitet haben. (I will have worked by tomorrow)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Note: Futur II is used mostly for assumptions (Vermutungen) about\n  past: Er wird schon gegangen sein. (He has probably already left)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "German Forms",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "German Form",
+    "Usage",
+    "Examples",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Konjunktiv I",
+    "Indirect\n  speech (reported speech), usually in news, reporting, formal writing",
+    "Er\n  sagt, er sei müde. (He says he\n  is tired)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Konjunktiv II",
+    "Polite\n  requests / unreal situations / suggestions",
+    "Könntest du mir helfen? (Could you\n  help me?)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Partizip I",
+    "Present\n  participle (-ing, ongoing action, adjective use)",
+    "Der laufende Motor ist laut. (The\n  running engine is loud)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Partizip II",
+    "Past\n  participle (used in Perfekt, passive, adjectives)",
+    "Ich\n  habe das Modell geprüft. (I\n  have checked the model)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Präpostionen",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ\n\n    (O-FUDGE-bis)",
+    "Dativ\n\n    (MAAN-VS-BAGZ)",
+    "Wechsel\n  \n\n    (displacement vs position)\n\n    (UÜ VIZ. HAAN)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ohne",
+    "mit",
+    "unter = under",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "für",
+    "außer = except",
+    "über = above (akk. if about a\n  person/thing)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "um",
+    "ab",
+    "vor = in front of",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "durch",
+    "nach",
+    "in",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "gegen = against",
+    "von",
+    "zwischen",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "entlang = along",
+    "seit",
+    "hinter = behind",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "bis",
+    "bei",
+    "an = at",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "aus",
+    "auf = on",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "gegenüber = opp.",
+    "neben = next",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "",
+    "zu",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Ausnahme:  \n  zu Hause = at home\n\n                            nach Hause =\n  to home",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "• Whenever there is\n  displacement = Akkusativ; E.g.:\n  Ich gehe ins Kino.\n\n    • Whenever the position is specified = Dativ; E.g.: Ich stehe im Kino.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Wechsel Verben (Wohin\n  oder wo?)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ\n  (Displacement)",
+    "Dativ (Position)",
+    "Examples",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "legen =  place horizontally",
+    "hat gelegt",
+    "liegen\n  !\n\n    (not legen)",
+    "hat\n  gelegen !\n\n    (not gelegt)",
+    "•\n  Ich lege das Buch auf den Tisch. (I put the book on the table) → Ich\n  habe das Buch auf den Tisch gelegt.\n\n    • Das Buch liegt auf dem Tisch. (The book is lying on the table) →\n  Das Buch hat auf dem Tisch gelegen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "setzen = sit",
+    "hat gesetzt",
+    "sitzen\n  !\n\n    (not setzen)",
+    "hat\n  gesessen !\n\n    (not gegessen)",
+    "•\n  Ich setze mich auf den Stuhl. (I am sitting down on the chair) → Ich\n  habe mich auf den Stuhl gesetzt.\n\n    • Ich sitze auf dem Stuhl. (I am [already] sitting on the chair) →\n  Ich habe auf dem Stuhl gesessen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "stellen = place\n  upright",
+    "hat gestellt",
+    "stehen\n  !\n\n    (not stellen)",
+    "hat\n  gestanden !\n\n    (not gestellt)",
+    "•\n  Ich stelle die Flasche auf den Tisch. (I place the bottle on the table)\n  → Ich habe die Flasche auf den Tisch gestellt.\n\n    • Die Flasche steht auf dem Tisch. (The bottle is standing on the table)\n  → Die Flasche hat auf dem Tisch gestanden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "hängen = hang",
+    "hat gehängt",
+    "hängen",
+    "hat\n  gehangen !\n\n    (not gehängt)",
+    "•\n  Ich hänge das Bild an die Wand. (I hang the picture on the wall) → Ich habe das Bild an die\n  Wand gehängt. (I hung the picture on the wall)\n\n    • Das Bild hängt an der Wand. (The picture is hanging on the wall) → Das Bild hat an der Wand\n  gehangen. (The picture was hanging on the wall)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Verb Kojuktion\n  (Präsens) for Modal Verben and Auxillary/Passive Verbs",
+    ""
+  ],
+  [
+    "",
+    "",
+    "sein",
+    "können\n\n    (can)",
+    "müssen\n\n    (must)",
+    "wollen\n\n    (want)",
+    "sollen\n\n    (should)",
+    "dürfen\n\n    (allowed)",
+    "mögen\n\n    (like)",
+    "möchten\n\n    (would like)",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "bin",
+    "kann",
+    "muss",
+    "will",
+    "soll",
+    "darf",
+    "mag",
+    "möchte",
+    "habe",
+    "werde",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "bist",
+    "kannst",
+    "musst",
+    "willst",
+    "sollst",
+    "darfst",
+    "magst",
+    "möchtest",
+    "hast",
+    "wirst",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "ist",
+    "kann",
+    "muss",
+    "will",
+    "soll",
+    "darf",
+    "mag",
+    "möchte",
+    "hat",
+    "wird",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "sind",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "seid",
+    "könnt",
+    "müsst",
+    "wollt",
+    "sollt",
+    "dürft",
+    "mögt",
+    "möchtet",
+    "habt",
+    "werdet",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "sind",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "Note:\n  Ich hätte gern = I would like",
+    ""
+  ],
+  [
+    "",
+    "Verb Kojuktion\n  (Präteritum) for Modal Verben and Auxillary/Passive Verbs",
+    ""
+  ],
+  [
+    "",
+    "",
+    "sein",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "war",
+    "kann",
+    "muss",
+    "will",
+    "soll",
+    "darf",
+    "mag",
+    "möchte",
+    "hatte",
+    "werde",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "warst",
+    "kannst",
+    "musst",
+    "willst",
+    "sollst",
+    "darfst",
+    "magst",
+    "möchtest",
+    "hattest",
+    "wirst",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "war",
+    "kann",
+    "muss",
+    "will",
+    "soll",
+    "darf",
+    "mag",
+    "möchte",
+    "hatte",
+    "wird",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "waren",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "hatten",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "wart",
+    "könnt",
+    "müsst",
+    "wollt",
+    "sollt",
+    "dürft",
+    "mögt",
+    "möchtet",
+    "hattet",
+    "werdet",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "waren",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "hatten",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "Verb Kojuktion\n  (Perfekt) for Modal Verben and Auxillary/Passive Verbs",
+    ""
+  ],
+  [
+    "",
+    "",
+    "sein",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "bin\n  gewesen",
+    "habe\n  gekonnt",
+    "habe\n  gemusst",
+    "habe\n  gewollt",
+    "habe\n  gesollt",
+    "habe\n  gedurft",
+    "habe\n  gemocht",
+    "—\n  (not common)",
+    "habe\n  gehabt",
+    "bin\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "bist\n  gewesen",
+    "hast\n  gekonnt",
+    "hast\n  gemusst",
+    "hast\n  gewollt",
+    "hast\n  gesollt",
+    "hast\n  gedurft",
+    "hast\n  gemocht",
+    "—",
+    "hast\n  gehabt",
+    "bist\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "ist\n  gewesen",
+    "hat\n  gekonnt",
+    "hat\n  gemusst",
+    "hat\n  gewollt",
+    "hat\n  gesollt",
+    "hat\n  gedurft",
+    "hat\n  gemocht",
+    "—",
+    "hat\n  gehabt",
+    "ist\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "sind\n  gewesen",
+    "haben\n  gekonnt",
+    "haben\n  gemusst",
+    "haben\n  gewollt",
+    "haben\n  gesollt",
+    "haben\n  gedurft",
+    "haben\n  gemocht",
+    "—",
+    "haben\n  gehabt",
+    "sind\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "seid\n  gewesen",
+    "habt\n  gekonnt",
+    "habt\n  gemusst",
+    "habt\n  gewollt",
+    "habt\n  gesollt",
+    "habt\n  gedurft",
+    "habt\n  gemocht",
+    "—",
+    "habt\n  gehabt",
+    "seid\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "sind\n  gewesen",
+    "haben\n  gekonnt",
+    "haben\n  gemusst",
+    "haben\n  gewollt",
+    "haben\n  gesollt",
+    "haben\n  gedurft",
+    "haben\n  gemocht",
+    "—",
+    "haben\n  gehabt",
+    "sind\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "Note: \"möchten\" has no\n  real Perfekt form; one uses wollen in Konjunktiv II instead.",
+    ""
+  ],
+  [
+    "",
+    "Verb Kojuktion\n  (Plusquamperfekt) for Modal Verben and Auxillary/Passive Verbs",
+    ""
+  ],
+  [
+    "",
+    "",
+    "sein",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "war\n  gewesen",
+    "hatte\n  gekonnt",
+    "hatte\n  gemusst",
+    "hatte\n  gewollt",
+    "hatte\n  gesollt",
+    "hatte\n  gedurft",
+    "hatte\n  gemocht",
+    "—\n  (not common)",
+    "hatte\n  gehabt",
+    "war\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "warst\n  gewesen",
+    "hattest\n  gekonnt",
+    "hattest\n  gemusst",
+    "hattest\n  gewollt",
+    "hattest\n  gesollt",
+    "hattest\n  gedurft",
+    "hattest\n  gemocht",
+    "—",
+    "hattest\n  gehabt",
+    "warst\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "war\n  gewesen",
+    "hatte\n  gekonnt",
+    "hatte\n  gemusst",
+    "hatte\n  gewollt",
+    "hatte\n  gesollt",
+    "hatte\n  gedurft",
+    "hatte\n  gemocht",
+    "—",
+    "hatte\n  gehabt",
+    "war\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "waren\n  gewesen",
+    "hatten\n  gekonnt",
+    "hatten\n  gemusst",
+    "hatten\n  gewollt",
+    "hatten\n  gesollt",
+    "hatten\n  gedurft",
+    "hatten\n  gemocht",
+    "—",
+    "hatten\n  gehabt",
+    "waren\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "wart\n  gewesen",
+    "hattet\n  gekonnt",
+    "hattet\n  gemusst",
+    "hattet\n  gewollt",
+    "hattet\n  gesollt",
+    "hattet\n  gedurft",
+    "hattet\n  gemocht",
+    "—",
+    "hattet\n  gehabt",
+    "wart\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "waren\n  gewesen",
+    "hatten\n  gekonnt",
+    "hatten\n  gemusst",
+    "hatten\n  gewollt",
+    "hatten\n  gesollt",
+    "hatten\n  gedurft",
+    "hatten\n  gemocht",
+    "—",
+    "hatten\n  gehabt",
+    "waren\n  geworden",
+    ""
+  ],
+  [
+    "",
+    "Note: \"möchten\" has no\n  real Plusquamperfekt form; one uses wollen in Konjunktiv II instead.",
+    ""
+  ],
+  [
+    "",
+    "Verb Kojuktion\n  (Futur I) for Modal Verben and Auxillary/Passive Verbs",
+    ""
+  ],
+  [
+    "",
+    "",
+    "sein",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "werde\n  sein",
+    "werde\n  können",
+    "werde\n  müssen",
+    "werde\n  wollen",
+    "werde\n  sollen",
+    "werde\n  dürfen",
+    "werde\n  mögen",
+    "—\n  (not common)",
+    "werde\n  haben",
+    "werde\n  werden",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "wirst\n  sein",
+    "wirst\n  können",
+    "wirst\n  müssen",
+    "wirst\n  wollen",
+    "wirst\n  sollen",
+    "wirst\n  dürfen",
+    "wirst\n  mögen",
+    "—",
+    "wirst\n  haben",
+    "wirst\n  werden",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "wird\n  sein",
+    "wird\n  können",
+    "wird\n  müssen",
+    "wird\n  wollen",
+    "wird\n  sollen",
+    "wird\n  dürfen",
+    "wird\n  mögen",
+    "—",
+    "wird\n  haben",
+    "wird\n  werden",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "werden\n  sein",
+    "werden\n  können",
+    "werden\n  müssen",
+    "werden\n  wollen",
+    "werden\n  sollen",
+    "werden\n  dürfen",
+    "werden\n  mögen",
+    "—",
+    "werden\n  haben",
+    "werden\n  werden",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "werdet\n  sein",
+    "werdet\n  können",
+    "werdet\n  müssen",
+    "werdet\n  wollen",
+    "werdet\n  sollen",
+    "werdet\n  dürfen",
+    "werdet\n  mögen",
+    "—",
+    "werdet\n  haben",
+    "werdet\n  werden",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "werden\n  sein",
+    "werden\n  können",
+    "werden\n  müssen",
+    "werden\n  wollen",
+    "werden\n  sollen",
+    "werden\n  dürfen",
+    "werden\n  mögen",
+    "—",
+    "werden\n  haben",
+    "werden\n  werden",
+    ""
+  ],
+  [
+    "",
+    "Note: \"möchten\" has no\n  real Futur I form; one uses wollen in Konjunktiv II instead.",
+    ""
+  ],
+  [
+    "",
+    "Verb Kojuktion\n  (Futur II) for Modal Verben and Auxillary/Passive Verbs",
+    ""
+  ],
+  [
+    "",
+    "",
+    "sein",
+    "können",
+    "müssen",
+    "wollen",
+    "sollen",
+    "dürfen",
+    "mögen",
+    "möchten",
+    "haben",
+    "werden",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "werde\n  gewesen sein",
+    "werde\n  gekonnt haben",
+    "werde\n  gemusst haben",
+    "werde\n  gewollt haben",
+    "werde\n  gesollt haben",
+    "werde\n  gedurft haben",
+    "werde\n  gemocht haben",
+    "—\n  (not common)",
+    "werde\n  gehabt haben",
+    "werde\n  geworden sein",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "wirst\n  gewesen sein",
+    "wirst\n  gekonnt haben",
+    "wirst\n  gemusst haben",
+    "wirst\n  gewollt haben",
+    "wirst\n  gesollt haben",
+    "wirst\n  gedurft haben",
+    "wirst\n  gemocht haben",
+    "—",
+    "wirst\n  gehabt haben",
+    "wirst\n  geworden sein",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "wird\n  gewesen sein",
+    "wird\n  gekonnt haben",
+    "wird\n  gemusst haben",
+    "wird\n  gewollt haben",
+    "wird\n  gesollt haben",
+    "wird\n  gedurft haben",
+    "wird\n  gemocht haben",
+    "—",
+    "wird\n  gehabt haben",
+    "wird\n  geworden sein",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "werden\n  gewesen sein",
+    "werden\n  gekonnt haben",
+    "werden\n  gemusst haben",
+    "werden\n  gewollt haben",
+    "werden\n  gesollt haben",
+    "werden\n  gedurft haben",
+    "werden\n  gemocht haben",
+    "—",
+    "werden\n  gehabt haben",
+    "werden\n  geworden sein",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "werdet\n  gewesen sein",
+    "werdet\n  gekonnt haben",
+    "werdet\n  gemusst haben",
+    "werdet\n  gewollt haben",
+    "werdet\n  gesollt haben",
+    "werdet\n  gedurft haben",
+    "werdet\n  gemocht haben",
+    "—",
+    "werdet\n  gehabt haben",
+    "werdet\n  geworden sein",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "werden\n  gewesen sein",
+    "werden\n  gekonnt haben",
+    "werden\n  gemusst haben",
+    "werden\n  gewollt haben",
+    "werden\n  gesollt haben",
+    "werden\n  gedurft haben",
+    "werden\n  gemocht haben",
+    "—",
+    "werden\n  gehabt haben",
+    "werden\n  geworden sein",
+    ""
+  ],
+  [
+    "",
+    "Note: \"möchten\" has no\n  real Futur I form; one uses wollen in Konjunktiv II instead.",
+    ""
+  ],
+  [
+    "",
+    "Konjuktiv II (I\n  would come if…. Form) Conjugation",
+    ""
+  ],
+  [
+    "",
+    "",
+    "Würde-Form + Infinitiv for\n  regelmäßig Präteritum",
+    "Unregelmäßig Präteritum",
+    "Modalverben im Konjunktiv\n  (Modalverb [finites Verb] + Infinitiv)",
+    "",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "ich",
+    "ich würde ….",
+    "ich käme …",
+    "ich könnte … kommen",
+    ""
+  ],
+  [
+    "",
+    "du",
+    "Würdest du bitte das Fenster öffnen?",
+    "du kämst …",
+    "du könntest … kommen",
+    ""
+  ],
+  [
+    "",
+    "er/sie/es",
+    "er/sie/es würde …",
+    "er/sie/es käme …",
+    "er/sie/es könnte … kommen",
+    ""
+  ],
+  [
+    "",
+    "Wir",
+    "wir würden …",
+    "wir kämen …",
+    "wir könnten … kommen",
+    ""
+  ],
+  [
+    "",
+    "Ihr",
+    "ihr würdet …",
+    "ihr kämet …",
+    "ihr könntet … kommen",
+    ""
+  ],
+  [
+    "",
+    "sie/Sie",
+    "sie/Sie würden …",
+    "sie/Sie kämen …",
+    "sie könnten … kommen",
+    ""
+  ],
+  [
+    "",
+    "",
+    "",
+    "würden form can also be used for these",
+    ""
+  ],
+  [
+    "",
+    "Passivsätze",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Präsens",
+    "werden + Partizip II",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Singular",
+    "Das Fahrrad wird geputzt.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plural",
+    "Die Fahrräder werden geputzt.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Singular",
+    "Das Fahrrad muss geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Plural",
+    "Die Fahrräder müssen geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Singular",
+    "Er sagte, dass das Fahrrad geputzt wird.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Plural",
+    "Er sagte, dass die\n  Fahrräder geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Sin.",
+    "Er sagte, dass das Fahrrad geputzt werden muss.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Pl.",
+    "Er sagte, dass die\n  Fahrräder geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Präteritum",
+    "wurden + Partizip II",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Singular",
+    "Das Fahrrad wurde geputzt.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plural",
+    "Die Fahrräder wurden geputzt.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Singular",
+    "Das Fahrrad musste geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Plural",
+    "Die Fahrräder mussten geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Singular",
+    "Er sagte, dass das Fahrrad geputzt wurde.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Plural",
+    "Er sagte, dass die\n  Fahrräder geputzt wurden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Sin.",
+    "Er sagte, dass das Fahrrad geputzt werden musste.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Pl.",
+    "Er sagte, dass die\n  Fahrräder geputzt werden mussten.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Perfekt",
+    "sein/haben + Partizip II +\n  worden",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Singular",
+    "Das Fahrrad ist geputzt worden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plural",
+    "Die Fahrräder sind geputzt worden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Singular",
+    "Das\n  Fahrrad hat geputzt werden müssen. (haben + Partizip II + werden\n  Infinitiv + MV Infinitiv)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Plural",
+    "Die Fahrräder haben geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Singular",
+    "Er sagte, dass das Fahrrad geputzt worden ist.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Plural",
+    "Er sagte, dass die\n  Fahrräder geputzt worden sind.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Sin.",
+    "Er\n  sagte, dass das Fahrrad hat geputzt werden müssen. (Achtung: konjugiertes Verb nicht am Ende!!!!)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Pl.",
+    "Er sagte, dass die\n  Fahrräder haben geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plusquamperfekt",
+    "war + Part. II + worden",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Singular",
+    "Das Fahrrad war geputzt worden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plural",
+    "Die Fahrräder waren geputzt worden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Singular",
+    "Das\n  Fahrrad hatte geputzt werden müssen. (hatten + Partizip II + werden\n  Infinitiv + MV Infinitiv)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Plural",
+    "Die\n  Fahrräder hatten geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Singular",
+    "Er\n  sagte, dass das Fahrrad geputzt worden war.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Plural",
+    "Er\n  sagte, dass die Fahrräder geputzt worden waren.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Sin.",
+    "Er\n  sagte, dass das Fahrrad hatte geputzt werden müssen. (Achtung: konjugiertes Verb nicht am Ende!!!!)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Pl.",
+    "Er\n  sagte, dass die Fahrräder hatten geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Futur I",
+    "werden\n  + Part. II + werden",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Singular",
+    "Das\n  Fahrrad wird geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plural",
+    "Die Fahrräder werden\n  geputzt werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Singular",
+    "Das\n  Fahrrad muss geputzt werden. /\n  Das Fahrrad wird geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Plural",
+    "Die\n  Fahrräder müssen geputzt werden.\n  / Die Fahrräder werden geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Singular",
+    "Er\n  sagte, dass das Fahrrad geputzt (werden) wird.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Plural",
+    "Er\n  sagte, dass die Fahrräder geputzt (werden) werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Sin.",
+    "Er\n  sagte, dass das Fahrrad geputzt werden muss. / Er sagte, dass das Fahrrad wird\n  geputzt werden müssen. (Achtung: konjugiertes Verb\n  nicht am Ende!!!!)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Pl.",
+    "Er\n  sagte, dass die Fahrräder geputzt werden müssen. / Er sagte, dass die Fahrräder werden\n  geputzt werden müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Futur II",
+    "werden\n  + Partizip II + worden + sein",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Singular",
+    "Das\n  Fahrrad wird geputzt worden sein.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Plural",
+    "Die\n  Fahrräder werden geputzt worden sein.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Singular",
+    "Das Fahrrad wird geputzt worden sein müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "MV - Plural",
+    "Die Fahrräder werden geputzt worden sein müssen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Singular",
+    "Er sagte, dass das Fahrrad geputzt worden sein wird.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS - Plural",
+    "Er sagte, dass die\n  Fahrräder geputzt worden sein werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Sin.",
+    "Er sagte, dass das Fahrrad geputzt worden sein müssen wird.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "NS mit MV - Pl.",
+    "Er sagte, dass die\n  Fahrräder geputzt worden sein müssen werden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Relativpronomen",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Case",
+    "Maskulin",
+    "Feminin",
+    "Neuter",
+    "Plural",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Nominativ",
+    "der",
+    "die",
+    "das",
+    "die",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Akkusativ",
+    "den",
+    "die",
+    "das",
+    "die",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Dativ",
+    "dem",
+    "der",
+    "dem",
+    "denen",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Genetiv",
+    "dessen",
+    "deren",
+    "dessen",
+    "deren",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Relativ Satz (Just\n  like 'which', 'who', etc. in English)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Das ist das Paar, das letzte Woche geheiratet hat.",
+    "1) The first\n  part of the statement is nominativ (HS)\n\n    2) The second part is an NS\n\n    3) The first word in the NS is the rel. pronomen (if there's a preposition,\n  it takes the first place and the rel. pronomen goes to the 2nd place)\n\n    4) The rel. pronomen corresponds to the subject in the HS\n\n    5) The case of the pronoun depends on the case of the NS",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Ist das der Mann, den du zu deinem Geburtstag eingeladen hast?",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Wie heißt eigentlich das Restaurant, in dem man so gut bedient wird?",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Kennst du die hübsche Frau, mit der\n  sich Tom schon seit Stunden unterhält?",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Der Patient, den man heute Nacht operiert hatte,\n  ist heute Morgen verstorben.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Beates Auto, mit dem wir nach Italien gefahren sind,\n  ist gestern gestohlen worden.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Das sind die Freunde, mit denen ich früher oft gespielt habe.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "N-Deklanation",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Kriterium",
+    "Details / Beispiele",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Grammatische\n  Merkmale",
+    "-\n  Männliche Nomen (der-Wörter)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-\n  Akkusative / Dative",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-\n  Mensch oder Tier",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-\n  Plural auf -en",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Endungen\n  typischer Wörter",
+    "Maskuline\n  Wörter, die enden auf: -e (Sg)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-and\n  / -ant / -ent",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-ist",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-oge",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-at",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "-graf",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "(Ausnahmen\n  - andere)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Beispiele\n  (Akkusativ)",
+    "Ich\n  frage den Deutschen.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Ich\n  füttere den Bären/einen Bären/die Bären/Bären.",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Typische Wörter",
+    "der\n  Praktikant\n\n    der Student\n\n    der Famulant\n\n    der Fabrikant\n\n    der Polizist\n\n    der Tourist\n\n    der Spekulant\n\n    der Fotograf\n\n    der Kollege\n\n    der Mensch\n\n    der Experte\n\n    der Vorgesetzte",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Spezielle Fälle /\n  Titel",
+    "der\n  Herr → Ich frage Herrn Müller",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "Ausnahmen",
+    "der Chef (ich frage meinen Chef)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "der Automat (ich kaufe einen neuen Automaten)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "das\n  Herz => das Herz, das Herz !!!! (Akk), dem Herzen (Dat), des Herzens (Gen)",
+    "",
+    "",
+    ""
+  ],
+  [
+    "",
+    "der\n  Buchstabe\n\n    der Friede(n)\n\n    der Gedanke\n\n    der Glaube\n\n    der Name\n\n    der Wille",
+    "",
+    "",
+    ""
+  ]
+]

@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SprachGo | The Ultimate German Learning Platform</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm glass-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-primary" href="#">
+                <i class="fa-solid fa-graduation-cap me-2"></i>SprachGo
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto nav-pills" id="mainTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="dashboard-tab" data-bs-toggle="pill" data-bs-target="#dashboard" type="button" role="tab">Dashboard</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="vocab-tab" data-bs-toggle="pill" data-bs-target="#vocab" type="button" role="tab" onclick="setTimeout(()=>{ if(window.vocabApp) window.vocabApp.switchView('table'); }, 50)">Vocabulary</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="verbs-tab" data-bs-toggle="pill" data-bs-target="#verbs" type="button" role="tab">Verbs</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="grammar-tab" data-bs-toggle="pill" data-bs-target="#grammar" type="button" role="tab">Grammar</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="practice-tab" data-bs-toggle="pill" data-bs-target="#practice" type="button" role="tab">Practice</button>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="d-flex align-items-center bg-light rounded-pill px-2 py-1 border dark-mode-adjust">
+                        <i class="fa-solid fa-globe text-primary me-2 ms-1"></i>
+                        <span class="text-muted small fw-bold me-2 d-none d-md-inline">Language:</span>
+                        <div id="google_translate_element" class="translate-widget m-0"></div>
+                    </div>
+                    <button class="btn btn-outline-secondary rounded-circle theme-toggle-btn" data-bs-toggle="offcanvas" data-bs-target="#customizerPanel" title="Customize Appearance">
+                        <i class="fa-solid fa-palette"></i>
+                    </button>
+                    <button id="themeToggle" class="btn btn-outline-secondary rounded-circle theme-toggle-btn" title="Toggle Light/Dark Theme">
+                        <i class="fa-solid fa-sun" id="themeIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container-fluid mt-5 pt-4">
+        <div class="tab-content" id="mainTabContent">
+            
+            <!-- Dashboard Tab -->
+            <div class="tab-pane fade show active" id="dashboard" role="tabpanel" tabindex="0">
+                <div class="row g-4 mt-2">
+                    <div class="col-12 text-center py-5 hero-section">
+                        <h1 class="display-4 fw-bolder mb-3">Willkommen bei <span class="text-primary notranslate" translate="no">SprachGo</span></h1>
+                        <p class="lead text-muted mb-4">Your AI-powered platform to master German from A1 to C1.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <button class="btn btn-primary btn-lg rounded-pill shadow" onclick="document.getElementById('vocab-tab').click()">Start Learning</button>
+                            <button class="btn btn-outline-primary btn-lg rounded-pill" onclick="document.getElementById('practice-tab').click()">Take a Quiz</button>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="card stat-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="stat-icon bg-primary-subtle text-primary mb-3">
+                                    <i class="fa-solid fa-book-open"></i>
+                                </div>
+                                <h3 class="fw-bold" id="totalVocabCount">0</h3>
+                                <p class="text-muted mb-0">Total Words Loaded</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card stat-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="stat-icon bg-success-subtle text-success mb-3">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                </div>
+                                <h3 class="fw-bold" id="wordsLearned">0</h3>
+                                <p class="text-muted mb-0">Words Mastered</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card stat-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="stat-icon bg-warning-subtle text-warning mb-3">
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h3 class="fw-bold" id="savedWordsCount">0</h3>
+                                <p class="text-muted mb-0">Saved for Review</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enterprise Data Management -->
+                <div class="row mt-5">
+                    <div class="col-12">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-header bg-transparent pt-4 pb-0 border-0">
+                                <h5 class="fw-bold"><i class="fa-solid fa-database text-primary me-2"></i>Data Management</h5>
+                                <p class="text-muted small">Backup your custom vocabulary, grammar topics, and quiz progress.</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex gap-3 align-items-center">
+                                    <button class="btn btn-outline-primary rounded-pill px-4" onclick="window.enterpriseApp.exportBackup()">
+                                        <i class="fa-solid fa-download me-2"></i> Export Full Backup
+                                    </button>
+                                    <div class="vr"></div>
+                                    <input type="file" id="importBackupFile" class="d-none" accept=".json" onchange="window.enterpriseApp.importBackup(this.files[0])">
+                                    <button class="btn btn-outline-secondary rounded-pill px-4" onclick="document.getElementById('importBackupFile').click()">
+                                        <i class="fa-solid fa-upload me-2"></i> Import Backup
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vocabulary Tab -->
+            <div class="tab-pane fade" id="vocab" role="tabpanel" tabindex="0">
+                <div class="row mt-4 mb-3">
+                    <div class="col-md-3" id="vocab-nav-col">
+                        <div class="card shadow-sm border-0 sticky-filter">
+                            <div class="card-header bg-transparent border-0 pt-4 pb-0">
+                                <h5 class="fw-bold"><i class="fa-solid fa-filter me-2 text-primary"></i>Filters</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-3">
+                                    <input type="text" id="searchInput" class="form-control rounded-pill" placeholder="Search words, meanings...">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold text-muted small text-uppercase">CEFR Level</label>
+                                    <select id="levelFilter" class="form-select rounded-pill">
+                                        <option value="all">All Levels</option>
+                                        <option value="A1">A1 - Beginner</option>
+                                        <option value="A2">A2 - Elementary</option>
+                                        <option value="B1">B1 - Intermediate</option>
+                                        <option value="B2">B2 - Upper Intermediate</option>
+                                        <option value="C1">C1 - Advanced</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold text-muted small text-uppercase">Part of Speech</label>
+                                    <select id="posFilter" class="form-select rounded-pill">
+                                        <option value="all">All POS</option>
+                                        <option value="Noun">Noun</option>
+                                        <option value="Verb">Verb</option>
+                                        <option value="Adjective">Adjective</option>
+                                        <option value="Adverb">Adverb</option>
+                                        <option value="Preposition">Preposition</option>
+                                        <option value="Conjunction">Conjunction</option>
+                                        <option value="Pronoun">Pronoun</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" id="savedOnlyFilter">
+                                        <label class="form-check-label" for="savedOnlyFilter">Saved Words Only</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-9" id="vocab-content-col">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="mb-0 fw-bold">Dictionary <span class="badge bg-primary rounded-pill fs-6 ms-2" id="resultsCount">0</span></h4>
+                            <div class="d-flex gap-2">
+                                <div class="btn-group" role="group">
+                                    <input type="radio" class="btn-check" name="viewToggle" id="viewCards" autocomplete="off" onchange="window.vocabApp.switchView('cards')">
+                                    <label class="btn btn-outline-secondary" for="viewCards" title="Card View"><i class="fa-solid fa-border-all"></i></label>
+
+                                    <input type="radio" class="btn-check" name="viewToggle" id="viewTable" autocomplete="off" checked onchange="window.vocabApp.switchView('table')">
+                                    <label class="btn btn-outline-secondary" for="viewTable" title="Table View"><i class="fa-solid fa-list"></i></label>
+                                </div>
+                                <button class="btn btn-primary shadow-sm" onclick="window.vocabApp.openAddWordModal()">
+                                    <i class="fa-solid fa-plus me-1"></i> Add
+                                </button>
+                                <button class="btn btn-outline-success" onclick="window.enterpriseApp.exportToCSV()">
+                                    <i class="fa-solid fa-file-csv me-1"></i> Export
+                                </button>
+                                <button class="btn btn-outline-primary" onclick="window.vocabApp.openAnkiImportModal()" title="Import Anki or CSV/TSV">
+                                    <i class="fa-solid fa-file-import me-1"></i> Import
+                                </button>
+                                <button class="btn btn-outline-info" onclick="window.vocabApp.jumpToBookmark()" title="Go to Bookmark">
+                                    <i class="fa-solid fa-bookmark me-1"></i>
+                                </button>
+                                <button class="btn btn-outline-secondary" onclick="window.vocabApp && window.vocabApp.toggleFilters()" title="Toggle Filters">
+                                    <i class="fa-solid fa-filter"></i>
+                                </button>
+                                <div class="dropdown">
+                                    <button class="btn btn-outline-secondary rounded-pill dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                        Sort By
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><a class="dropdown-item" href="#" onclick="window.vocabApp.sortData('word', 'asc')">A-Z</a></li>
+                                        <li><a class="dropdown-item" href="#" onclick="window.vocabApp.sortData('level', 'asc')">Level (A1-C1)</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Vocabulary List -->
+                        <div id="vocabList" class="row g-3">
+                            <!-- Cards or Table populated by JS -->
+                            <div class="col-12 text-center py-5" id="vocabLoading">
+                                <div class="spinner-border text-primary" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
+                                <p class="mt-2 text-muted">Loading 40,000+ words...</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Table Container (Hidden initially) -->
+                        <div id="vocabTableContainer" class="d-none rounded border overflow-hidden" style="display: flex; flex-direction: column; height: 70vh;">
+                            <!-- Sticky header outside virtual scroll area (with dummy scrollbar for alignment) -->
+                            <div style="flex-shrink: 0; overflow-y: scroll; scrollbar-color: transparent transparent;">
+                                <table class="table table-bordered mb-0" id="vocabTableHeader" style="table-layout: fixed; width: 100%;">
+                                <thead style="background:#212529;">
+                                    <tr>
+                                        <th style="width: 8%; color:#fff; font-weight:700; padding:10px 12px;">Level</th>
+                                        <th style="width: 25%; color:#fff; font-weight:700; padding:10px 12px;">Word</th>
+                                        <th style="width: 11%; color:#fff; font-weight:700; padding:10px 12px;">POS</th>
+                                        <th style="width: 38%; color:#fff; font-weight:700; padding:10px 12px;">Meaning</th>
+                                        <th style="width: 12%; color:#fff; font-weight:700; padding:10px 12px;">Synonyms</th>
+                                        <th style="width: 6%; color:#fff; font-weight:700; padding:10px 12px;">Actions</th>
+                                    </tr>
+                                </thead>
+                            </table>
+                            </div>
+                            <!-- Scrollable body -->
+                            <div id="vocabScrollBody" style="flex: 1; overflow-y: auto; position: relative;">
+                                <div id="virtualScroller" style="position: relative; width: 100%;">
+                                    <table class="table table-hover mb-0" id="vocabTable" style="table-layout: fixed; width: 100%;">
+                                        <colgroup>
+                                            <col style="width: 8%">
+                                            <col style="width: 25%">
+                                            <col style="width: 11%">
+                                            <col style="width: 38%">
+                                            <col style="width: 12%">
+                                            <col style="width: 6%">
+                                        </colgroup>
+                                        <tbody id="vocabTableBody" style="position: absolute; top: 0; left: 0; width: 100%;">
+                                            <!-- Virtual Rows Injected Here -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Pagination (Cards Only) -->
+                        <nav class="mt-4 d-flex justify-content-center" id="vocabPaginationContainer">
+                            <ul class="pagination pagination-rounded" id="vocabPagination">
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Verbs Tab -->
+            <div class="tab-pane fade" id="verbs" role="tabpanel" tabindex="0">
+                <div class="row mt-4 mb-3">
+                    <div class="col-md-3">
+                        <div class="card shadow-sm border-0 sticky-filter">
+                            <div class="card-header bg-transparent border-0 pt-4 pb-0">
+                                <h5 class="fw-bold"><i class="fa-solid fa-filter me-2 text-primary"></i>Verb Filters</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-3">
+                                    <input type="text" id="verbSearchInput" class="form-control rounded-pill" placeholder="Search verbs...">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold text-muted small text-uppercase">CEFR Level</label>
+                                    <select id="verbLevelFilter" class="form-select rounded-pill">
+                                        <option value="all">All Levels</option>
+                                        <option value="A1">A1 - Beginner</option>
+                                        <option value="A2">A2 - Elementary</option>
+                                        <option value="B1">B1 - Intermediate</option>
+                                        <option value="B2">B2 - Upper Intermediate</option>
+                                        <option value="C1">C1 - Advanced</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="mb-0 fw-bold">Verbs <span class="badge bg-primary rounded-pill fs-6 ms-2" id="verbResultsCount">0</span></h4>
+                        </div>
+                        
+                        <!-- Table Container -->
+                        <div id="verbTableContainer" class="rounded border overflow-auto" style="height: 70vh;">
+                            <div id="virtualVerbScroller" style="position: relative; width: 100%;">
+                                <table class="table table-hover mb-0 sticky-header-table" id="verbTable">
+                                    <thead class="table-light sticky-top">
+                                        <tr>
+                                            <th style="width: 10%">Level</th>
+                                            <th style="width: 30%">Verb</th>
+                                            <th style="width: 40%">Meaning</th>
+                                            <th style="width: 20%">Conjugation</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="verbTableBody" style="position: absolute; top: 0; left: 0; width: 100%;">
+                                        <!-- Virtual Rows Injected Here -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grammar Tab -->
+            <div class="tab-pane fade" id="grammar" role="tabpanel" tabindex="0">
+                <div class="d-flex justify-content-start mt-4 mb-2">
+                    <button class="btn btn-sm btn-outline-secondary rounded-pill" onclick="document.getElementById('grammarSidebar').classList.toggle('d-none'); document.getElementById('grammarContentArea').classList.toggle('col-md-9'); document.getElementById('grammarContentArea').classList.toggle('col-md-12');">
+                        <i class="fa-solid fa-bars-staggered me-1"></i> Toggle Sidebar
+                    </button>
+                </div>
+                <div class="row">
+                    <div class="col-md-3" id="grammarSidebar">
+                        <div class="list-group list-group-flush shadow-sm rounded grammar-nav sticky-filter" id="grammarNav" role="tablist">
+                            <a class="list-group-item list-group-item-action active fw-bold" id="list-a1-list" data-bs-toggle="list" href="#list-a1" role="tab"><span class="badge bg-success me-2">A1</span> Foundation</a>
+                            <a class="list-group-item list-group-item-action fw-bold" id="list-a2-list" data-bs-toggle="list" href="#list-a2" role="tab"><span class="badge bg-info me-2">A2</span> Core Expansion</a>
+                            <a class="list-group-item list-group-item-action fw-bold" id="list-b1-list" data-bs-toggle="list" href="#list-b1" role="tab"><span class="badge bg-warning text-dark me-2">B1</span> Intermediate</a>
+                            <a class="list-group-item list-group-item-action fw-bold" id="list-b2-list" data-bs-toggle="list" href="#list-b2" role="tab"><span class="badge bg-primary me-2">B2</span> Advanced</a>
+                            <a class="list-group-item list-group-item-action fw-bold" id="list-c1-list" data-bs-toggle="list" href="#list-c1" role="tab"><span class="badge bg-danger me-2">C1</span> Master Level</a>
+                        </div>
+                    </div>
+                    <div class="col-md-9" id="grammarContentArea">
+                        <div class="card shadow-sm border-0 grammar-content">
+                            <div class="card-body p-5">
+                                <div class="tab-content" id="nav-tabContent">
+                                    <!-- A1 -->
+                                    <div class="tab-pane fade show active" id="list-a1" role="tabpanel">
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-4">
+                                            <h2 class="fw-bolder mb-0 text-success">A1 — Foundation</h2>
+                                            <button class="btn btn-sm btn-outline-success rounded-pill" onclick="window.grammarApp.openAddGrammarModal('A1')"><i class="fa-solid fa-plus"></i> Add Topic</button>
+                                        </div>
+                                        <div id="grammar-a1-content"></div>
+                                    </div>
+                                    <!-- A2 -->
+                                    <div class="tab-pane fade" id="list-a2" role="tabpanel">
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-4">
+                                            <h2 class="fw-bolder mb-0 text-info">A2 — Core Expansion</h2>
+                                            <button class="btn btn-sm btn-outline-info rounded-pill" onclick="window.grammarApp.openAddGrammarModal('A2')"><i class="fa-solid fa-plus"></i> Add Topic</button>
+                                        </div>
+                                        <div id="grammar-a2-content"></div>
+                                    </div>
+                                    <!-- B1 -->
+                                    <div class="tab-pane fade" id="list-b1" role="tabpanel">
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-4">
+                                            <h2 class="fw-bolder mb-0 text-warning">B1 — Intermediate</h2>
+                                            <button class="btn btn-sm btn-outline-warning rounded-pill" onclick="window.grammarApp.openAddGrammarModal('B1')"><i class="fa-solid fa-plus"></i> Add Topic</button>
+                                        </div>
+                                        <div id="grammar-b1-content"></div>
+                                    </div>
+                                    <!-- B2 -->
+                                    <div class="tab-pane fade" id="list-b2" role="tabpanel">
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-4">
+                                            <h2 class="fw-bolder mb-0 text-primary">B2 — Advanced</h2>
+                                            <button class="btn btn-sm btn-outline-primary rounded-pill" onclick="window.grammarApp.openAddGrammarModal('B2')"><i class="fa-solid fa-plus"></i> Add Topic</button>
+                                        </div>
+                                        <div id="grammar-b2-content"></div>
+                                    </div>
+                                    <!-- C1 -->
+                                    <div class="tab-pane fade" id="list-c1" role="tabpanel">
+                                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-4">
+                                            <h2 class="fw-bolder mb-0 text-danger">C1 — Master Level</h2>
+                                            <button class="btn btn-sm btn-outline-danger rounded-pill" onclick="window.grammarApp.openAddGrammarModal('C1')"><i class="fa-solid fa-plus"></i> Add Topic</button>
+                                        </div>
+                                        <div id="grammar-c1-content"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Tab -->
+            <div class="tab-pane fade" id="practice" role="tabpanel" tabindex="0">
+                <div class="row justify-content-center mt-5">
+                    <div class="col-md-8">
+                        <div class="card shadow border-0 practice-card">
+                            <div class="card-header bg-primary text-white p-4 rounded-top">
+                                <h3 class="mb-0 fw-bold"><i class="fa-solid fa-gamepad me-2"></i>Practice Arena</h3>
+                                <p class="mb-0 text-white-50">Test your knowledge with adaptive quizzes</p>
+                            </div>
+                            <div class="card-body p-5" id="practiceSetup">
+                                <h5 class="fw-bold mb-4">Quiz Settings</h5>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label text-muted fw-semibold">Level</label>
+                                        <select class="form-select" id="quizLevel">
+                                            <option value="A1">A1</option>
+                                            <option value="A2">A2</option>
+                                            <option value="B1">B1</option>
+                                            <option value="B2">B2</option>
+                                            <option value="C1">C1</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label text-muted fw-semibold">Topic</label>
+                                        <select class="form-select" id="quizTopic">
+                                            <option value="Vocabulary">Vocabulary Meaning</option>
+                                            <option value="Article">Noun Articles (der/die/das)</option>
+                                            <option value="Verb">Verb Conjugations (Past/Perfect)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 mt-4 text-center">
+                                        <button class="btn btn-primary btn-lg rounded-pill px-5 shadow" onclick="window.practiceApp.startQuiz()">Start Quiz <i class="fa-solid fa-arrow-right ms-2"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Quiz Arena (Hidden by default) -->
+                            <div class="card-body p-5 d-none" id="quizArena">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="badge bg-secondary rounded-pill" id="quizProgress">Question 1/10</span>
+                                    <span class="fw-bold text-success" id="quizScore">Score: 0</span>
+                                </div>
+                                <div class="progress mb-4" style="height: 10px;">
+                                    <div class="progress-bar bg-primary" id="quizProgressBar" role="progressbar" style="width: 10%"></div>
+                                </div>
+                                
+                                <div class="text-center mb-5">
+                                    <h2 class="fw-bold display-6 mb-3" id="quizQuestionText">What is the meaning of "Haus"?</h2>
+                                </div>
+                                
+                                <div class="d-grid gap-3" id="quizOptions">
+                                    <!-- Options injected here -->
+                                </div>
+                                
+                                <div id="quizFeedback" class="mt-4 alert d-none" role="alert"></div>
+                                
+                                <div class="text-end mt-4 d-none" id="quizNextBtnContainer">
+                                    <button class="btn btn-primary rounded-pill px-4" onclick="window.practiceApp.nextQuestion()">Next <i class="fa-solid fa-chevron-right ms-1"></i></button>
+                                </div>
+                            </div>
+                            
+                            <!-- Quiz Results (Hidden by default) -->
+                            <div class="card-body p-5 text-center d-none" id="quizResults">
+                                <div class="mb-4">
+                                    <i class="fa-solid fa-trophy fa-4x text-warning"></i>
+                                </div>
+                                <h2 class="fw-bold">Quiz Completed!</h2>
+                                <p class="lead text-muted mb-4">You scored <span id="finalScore" class="fw-bold text-primary">0</span> out of <span id="totalQuestions" class="fw-bold">10</span>.</p>
+                                <button class="btn btn-outline-primary rounded-pill px-4 me-2" onclick="window.practiceApp.resetQuiz()">Try Again</button>
+                                <button class="btn btn-primary rounded-pill px-4" onclick="document.getElementById('vocab-tab').click()">Review Words</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- Word Detail Modal -->
+    <div class="modal fade" id="wordModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-5 pt-2" id="wordModalBody">
+                    <!-- Word details injected via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit/Add Word Modal -->
+    <div class="modal fade" id="editWordModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="editWordModalTitle">Add/Edit Word</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="editWordForm">
+                        <input type="hidden" id="editWordId">
+                        <div class="row g-3">
+                            <div class="col-md-8">
+                                <label class="form-label fw-bold">Word <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="editWordText" required placeholder="e.g. Hund">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Article</label>
+                                <select class="form-select" id="editWordArticle">
+                                    <option value="">None</option>
+                                    <option value="der">der (Masculine)</option>
+                                    <option value="die">die (Feminine)</option>
+                                    <option value="das">das (Neuter)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Part of Speech</label>
+                                <select class="form-select" id="editWordPos">
+                                    <option value="Noun">Noun</option>
+                                    <option value="Verb">Verb</option>
+                                    <option value="Adjective">Adjective</option>
+                                    <option value="Adverb">Adverb</option>
+                                    <option value="Preposition">Preposition</option>
+                                    <option value="Pronoun">Pronoun</option>
+                                    <option value="Conjunction">Conjunction</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">CEFR Level</label>
+                                <select class="form-select" id="editWordLevel">
+                                    <option value="A1">A1</option>
+                                    <option value="A2">A2</option>
+                                    <option value="B1">B1</option>
+                                    <option value="B2">B2</option>
+                                    <option value="C1">C1</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Plural Form</label>
+                                <input type="text" class="form-control" id="editWordPlural" placeholder="e.g. -e, -en, -s">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Synonyms</label>
+                                <input type="text" class="form-control" id="editWordSynonyms" placeholder="Separate with commas (e.g. synonym1, synonym2)">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Meanings <span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="editWordMeanings" rows="2" required placeholder="Separate multiple meanings with commas"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Examples</label>
+                                <textarea class="form-control" id="editWordExamples" rows="3" placeholder="German: English meaning (one per line)"></textarea>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="window.vocabApp.saveEditedWord()">Save Word</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Anki / CSV Importer Wizard Modal -->
+    <div class="modal fade" id="ankiImportModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold"><i class="fa-solid fa-file-import text-primary me-2"></i>Anki & Text Import Wizard</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                
+                <div class="modal-body p-4 position-relative">
+                    <!-- Progress Overlay -->
+                    <div id="ankiImportLoading" class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 d-none flex-column justify-content-center align-items-center rounded-3" style="z-index: 1055;">
+                        <div class="spinner-border text-primary mb-3" style="width: 3rem; height: 3rem;" role="status"></div>
+                        <h6 class="text-white fw-bold" id="ankiImportLoadingText">Processing file...</h6>
+                    </div>
+
+                    <!-- Step 1: File Selection -->
+                    <div id="ankiImportStep1" class="import-step">
+                        <ul class="nav nav-pills mb-4 justify-content-center" id="ankiImportTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active rounded-pill px-4" id="local-file-tab" data-bs-toggle="pill" data-bs-target="#local-file-pane" type="button" role="tab" aria-controls="local-file-pane" aria-selected="true">
+                                    <i class="fa-solid fa-file-upload me-2"></i>Local File
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link rounded-pill px-4" id="url-import-tab" data-bs-toggle="pill" data-bs-target="#url-import-pane" type="button" role="tab" aria-controls="url-import-pane" aria-selected="false">
+                                    <i class="fa-solid fa-link me-2"></i>Import from URL
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="ankiImportTabsContent">
+                            <!-- Local File Tab -->
+                            <div class="tab-pane fade show active" id="local-file-pane" role="tabpanel" aria-labelledby="local-file-tab">
+                                <div class="border border-dashed border-primary rounded-4 p-5 text-center bg-light-subtle mb-4" id="ankiDropZone" style="cursor: pointer;">
+                                    <i class="fa-solid fa-cloud-arrow-up fa-3x text-primary mb-3"></i>
+                                    <h5 class="fw-bold">Drag and drop your Anki deck or data file</h5>
+                                    <p class="text-muted small">Supports Anki Package (<code>.apkg</code>), plain text notes (<code>.txt</code>), CSV (<code>.csv</code>), or TSV (<code>.tsv</code>)</p>
+                                    <input type="file" id="ankiFileInput" class="d-none" accept=".apkg,.txt,.csv,.tsv" multiple>
+                                    <button type="button" class="btn btn-primary rounded-pill px-4" onclick="document.getElementById('ankiFileInput').click()">Choose File</button>
+                                </div>
+                            </div>
+                            
+                            <!-- URL Import Tab -->
+                            <div class="tab-pane fade" id="url-import-pane" role="tabpanel" aria-labelledby="url-import-tab">
+                                <div class="border border-solid border-primary rounded-4 p-5 bg-light-subtle mb-4" style="border-style: solid !important; border-width: 1px !important;">
+                                    <div class="mb-3 text-center">
+                                        <i class="fa-solid fa-globe fa-3x text-primary mb-3"></i>
+                                        <h5 class="fw-bold">Import from Web Link</h5>
+                                        <p class="text-muted small">Fetch public German-English Anki decks or CSV files from the internet</p>
+                                    </div>
+                                    <div class="input-group mb-3">
+                                        <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-link"></i></span>
+                                        <input type="url" class="form-control border-start-0" id="ankiImportUrl" placeholder="https://example.com/german-vocab.apkg">
+                                        <button class="btn btn-primary px-4" type="button" onclick="window.vocabApp.fetchImportFromUrl()">Fetch File</button>
+                                    </div>
+                                    <div id="urlImportFeedback" class="alert alert-danger d-none small mb-0 py-2"></div>
+                                    <div class="form-text small text-muted mt-2">
+                                        <i class="fa-solid fa-circle-info me-1"></i> Public files from GitHub (using Raw url), Dropbox, or Google Drive sharing links are supported.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card bg-light-subtle border-0">
+                            <div class="card-body">
+                                <h6 class="fw-bold text-primary mb-2"><i class="fa-solid fa-circle-question me-2"></i>How to export from Anki?</h6>
+                                <ol class="small text-muted mb-0 ps-3">
+                                    <li>Open Anki, click <strong>File</strong> &rarr; <strong>Export...</strong></li>
+                                    <li>Set Export Format to <strong>Notes in Plain Text (.txt)</strong> or export as a packaged deck <strong>(.apkg)</strong>.</li>
+                                    <li>Check "Include unique identifiers" if exporting plain text, then click Export and save the file.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Mapping / Configuration -->
+                    <div id="ankiImportStep2" class="import-step d-none">
+                        <h6 class="fw-bold mb-2"><i class="fa-solid fa-gears text-primary me-2"></i>Map Fields & Configure</h6>
+                        
+                        <div id="ankiValidationAlert" class="alert alert-danger d-none small py-2 mb-3">
+                            <i class="fa-solid fa-triangle-exclamation me-2"></i>
+                            <span id="ankiValidationMessage">The mapped fields do not appear to contain valid German-English vocabulary. Please verify your fields.</span>
+                        </div>
+                        
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-muted text-uppercase">German Word Field <span class="text-danger">*</span></label>
+                                <select class="form-select" id="ankiMapWord" required></select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-muted text-uppercase">English Meaning Field <span class="text-danger">*</span></label>
+                                <select class="form-select" id="ankiMapMeaning" required></select>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-muted text-uppercase">Article Field (Optional)</label>
+                                <select class="form-select" id="ankiMapArticle">
+                                    <option value="">-- Autodetect or None --</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-muted text-uppercase">Plural Field (Optional)</label>
+                                <select class="form-select" id="ankiMapPlural">
+                                    <option value="">-- Autodetect or None --</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-semibold small text-muted text-uppercase">Part of Speech Field (Optional)</label>
+                                <select class="form-select" id="ankiMapPos">
+                                    <option value="">-- None / Default --</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-muted text-uppercase">Default CEFR Level</label>
+                                <select class="form-select" id="ankiDefaultLevel">
+                                    <option value="A1">A1 - Beginner</option>
+                                    <option value="A2">A2 - Elementary</option>
+                                    <option value="B1">B1 - Intermediate</option>
+                                    <option value="B2">B2 - Upper Intermediate</option>
+                                    <option value="C1">C1 - Advanced</option>
+                                </select>
+                                <div class="form-text small">Applies to all imported words.</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-2 d-flex justify-content-between align-items-center">
+                            <span class="fw-semibold small text-muted text-uppercase">Preview Data (First 3 Cards)</span>
+                            <span class="badge bg-secondary" id="ankiTotalCardsCount">0 cards found</span>
+                        </div>
+                        <div class="table-responsive border rounded-3 mb-3">
+                            <table class="table table-sm table-striped table-bordered mb-0 small" style="min-width: 500px;">
+                                <thead class="table-light" id="ankiPreviewHead"></thead>
+                                <tbody id="ankiPreviewBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Summary / Confirmation -->
+                    <div id="ankiImportStep3" class="import-step d-none">
+                        <div class="text-center py-4">
+                            <i class="fa-solid fa-circle-check fa-4x text-success mb-3"></i>
+                            <h4 class="fw-bold">Ready to Import!</h4>
+                            <p class="text-muted" id="ankiSummaryText">0 new vocabulary words found.</p>
+                            
+                            <div class="row justify-content-center mt-4">
+                                <div class="col-md-8">
+                                    <div class="list-group list-group-flush text-start border rounded-3 bg-light-subtle">
+                                        <div class="list-group-item d-flex justify-content-between">
+                                            <span>Total entries found:</span>
+                                            <strong id="ankiStatTotal">0</strong>
+                                        </div>
+                                        <div class="list-group-item d-flex justify-content-between">
+                                            <span>New words to add:</span>
+                                            <strong class="text-success" id="ankiStatNew">0</strong>
+                                        </div>
+                                        <div class="list-group-item d-flex justify-content-between">
+                                            <span>Existing words to update:</span>
+                                            <strong class="text-warning" id="ankiStatUpdate">0</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-footer justify-content-between border-top">
+                    <div>
+                        <button type="button" class="btn btn-secondary d-none" id="ankiPrevBtn" onclick="window.vocabApp.ankiPrevStep()">
+                            <i class="fa-solid fa-arrow-left me-1"></i> Back
+                        </button>
+                    </div>
+                    <div>
+                        <button type="button" class="btn btn-outline-secondary me-2" data-bs-dismiss="modal">Cancel</button>
+                        <button type="button" class="btn btn-primary" id="ankiNextBtn" disabled onclick="window.vocabApp.ankiNextStep()">
+                            Next <i class="fa-solid fa-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit/Add Grammar Modal -->
+    <div class="modal fade" id="editGrammarModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="editGrammarModalTitle">Add/Edit Grammar Topic</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="editGrammarForm">
+                        <input type="hidden" id="editGrammarId">
+                        <div class="row g-3">
+                            <div class="col-md-8">
+                                <label class="form-label fw-bold">Topic Title <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="editGrammarTitle" required placeholder="e.g. Sentence Structure">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">CEFR Level</label>
+                                <select class="form-select" id="editGrammarLevel">
+                                    <option value="A1">A1</option>
+                                    <option value="A2">A2</option>
+                                    <option value="B1">B1</option>
+                                    <option value="B2">B2</option>
+                                    <option value="C1">C1</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Icon Class (FontAwesome)</label>
+                                <input type="text" class="form-control" id="editGrammarIcon" placeholder="e.g. fa-solid fa-layer-group">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Explanation (HTML allowed) <span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="editGrammarExplanation" rows="4" required placeholder="<p>Explain the rule here...</p>"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Examples (HTML allowed)</label>
+                                <textarea class="form-control" id="editGrammarExamples" rows="4" placeholder="<em>Ich lerne Deutsch.</em>"></textarea>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="window.grammarApp.saveEditedGrammar()">Save Topic</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Verb Detail Modal -->
+    <div class="modal fade" id="verbModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-5 pt-2" id="verbModalBody">
+                    <!-- Verb details injected via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Translate Script -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en'
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <!-- Appearance Customizer Panel -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="customizerPanel" aria-labelledby="customizerPanelLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold" id="customizerPanelLabel"><i class="fa-solid fa-palette text-primary me-2"></i>Appearance</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <!-- Theme Colors -->
+            <div class="mb-4">
+                <h6 class="fw-bold mb-3 text-muted">Primary Color</h6>
+                <div class="d-flex flex-wrap gap-2" id="colorPicker">
+                    <button class="btn color-btn rounded-circle p-0 active-color" data-color="#4361ee" style="width:35px; height:35px; background-color: #4361ee; border: 2px solid var(--bg-card); box-shadow: 0 0 0 2px #4361ee;" title="Blue (Default)"></button>
+                    <button class="btn color-btn rounded-circle p-0" data-color="#10b981" style="width:35px; height:35px; background-color: #10b981; border: 2px solid var(--bg-card);" title="Emerald"></button>
+                    <button class="btn color-btn rounded-circle p-0" data-color="#8b5cf6" style="width:35px; height:35px; background-color: #8b5cf6; border: 2px solid var(--bg-card);" title="Purple"></button>
+                    <button class="btn color-btn rounded-circle p-0" data-color="#ef4444" style="width:35px; height:35px; background-color: #ef4444; border: 2px solid var(--bg-card);" title="Rose"></button>
+                    <button class="btn color-btn rounded-circle p-0" data-color="#f59e0b" style="width:35px; height:35px; background-color: #f59e0b; border: 2px solid var(--bg-card);" title="Amber"></button>
+                </div>
+            </div>
+
+            <!-- Typography -->
+            <div class="mb-4">
+                <h6 class="fw-bold mb-3 text-muted">Typography</h6>
+                <select class="form-select mb-2" id="fontSelector">
+                    <option value="'Inter', sans-serif">Inter (Modern & Clean)</option>
+                    <option value="'Roboto', sans-serif">Roboto (Standard)</option>
+                    <option value="'Outfit', sans-serif">Outfit (Geometric & Friendly)</option>
+                    <option value="'Playfair Display', serif">Playfair (Academic Serif)</option>
+                </select>
+            </div>
+
+            <!-- UI Skin -->
+            <div class="mb-4">
+                <h6 class="fw-bold mb-3 text-muted">UI Aesthetic</h6>
+                <div class="btn-group w-100" role="group">
+                    <input type="radio" class="btn-check" name="skinToggle" id="skinGlass" value="glass" autocomplete="off" checked>
+                    <label class="btn btn-outline-primary" for="skinGlass">Glassmorphism</label>
+
+                    <input type="radio" class="btn-check" name="skinToggle" id="skinSolid" value="solid" autocomplete="off">
+                    <label class="btn btn-outline-primary" for="skinSolid">Solid Flat</label>
+                </div>
+            </div>
+
+            <!-- Layout Width -->
+            <div class="mb-4">
+                <h6 class="fw-bold mb-3 text-muted">Layout Width</h6>
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="layoutFluidToggle">
+                    <label class="form-check-label" for="layoutFluidToggle">Stretch to Full Width</label>
+                </div>
+            </div>
+            
+            <div class="alert alert-info small mt-auto mb-0">
+                <i class="fa-solid fa-circle-info me-1"></i> Your preferences are saved automatically!
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/customizer.js"></script>
+    <!-- Modular App Scripts -->
+    <script type="module" src="js/main.js?v=6"></script>
+</body>
+</html>

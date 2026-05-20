@@ -1,0 +1,12 @@
+# Backups and temp files
+*.bak
+*.zip
+*.log
+.env
+__pycache__/
+
+# PDF files (large files)
+*.pdf
+aspekte_raw.txt
+arwen_raw.txt
+extracted_pdf_words.json

@@ -1,0 +1,23 @@
+# 🚀 ULTRA SUPER ENTERPRISE PROMPT
+
+## German Learning Platform (A1–C1 | Vocabulary + Grammar + Intelligence System)
+
+Act as a **principal software architect, senior full-stack engineer, UX designer, and certified German language expert (Goethe / telc / ÖSD aligned)**.
+
+Design and build a **production-grade, scalable German learning web platform** covering **complete CEFR levels (A1–C1)** with:
+
+* Vocabulary mastery
+* Grammar intelligence engine
+* Practice & assessment system
+* Adaptive learning & filtering
+
+---
+
+# 🎯 1. CORE OBJECTIVE
+
+Build a **modern, high-performance web app** using:
+
+* HTML5
+* CSS3
+* Bootstrap (latest)
+<truncated 5514 bytes>

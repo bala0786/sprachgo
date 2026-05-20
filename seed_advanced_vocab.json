@@ -1,0 +1,257 @@
+[
+  {
+    "id": "b1_001",
+    "word": "die Herausforderung",
+    "word_raw": "herausforderung",
+    "article": "die",
+    "plural": "Herausforderungen",
+    "pos": "Noun",
+    "level": "B1",
+    "meanings": ["challenge"],
+    "synonyms": ["das Problem", "die Aufgabe"],
+    "examples": [
+      {
+        "german": "Das neue Projekt ist eine große Herausforderung für unser Team.",
+        "english": "The new project is a big challenge for our team."
+      }
+    ]
+  },
+  {
+    "id": "b1_002",
+    "word": "die Erfahrung",
+    "word_raw": "erfahrung",
+    "article": "die",
+    "plural": "Erfahrungen",
+    "pos": "Noun",
+    "level": "B1",
+    "meanings": ["experience"],
+    "synonyms": ["das Erlebnis"],
+    "examples": [
+      {
+        "german": "Er hat viel Erfahrung in diesem Beruf gesammelt.",
+        "english": "He has gained a lot of experience in this profession."
+      }
+    ]
+  },
+  {
+    "id": "b1_003",
+    "word": "sich bewerben",
+    "word_raw": "bewerben",
+    "article": null,
+    "plural": null,
+    "pos": "Verb",
+    "level": "B1",
+    "meanings": ["to apply (for a job)"],
+    "synonyms": ["kandidieren"],
+    "examples": [
+      {
+        "german": "Sie möchte sich um die Stelle als Managerin bewerben.",
+        "english": "She wants to apply for the position as a manager."
+      }
+    ]
+  },
+  {
+    "id": "b1_004",
+    "word": "die Entwicklung",
+    "word_raw": "entwicklung",
+    "article": "die",
+    "plural": "Entwicklungen",
+    "pos": "Noun",
+    "level": "B1",
+    "meanings": ["development", "evolution"],
+    "synonyms": ["der Fortschritt"],
+    "examples": [
+      {
+        "german": "Die technologische Entwicklung geht sehr schnell.",
+        "english": "Technological development is moving very fast."
+      }
+    ]
+  },
+  {
+    "id": "b1_005",
+    "word": "erfolgreich",
+    "word_raw": "erfolgreich",
+    "article": null,
+    "plural": null,
+    "pos": "Adjective",
+    "level": "B1",
+    "meanings": ["successful"],
+    "synonyms": ["siegreich", "gewinnbringend"],
+    "examples": [
+      {
+        "german": "Das Unternehmen war letztes Jahr sehr erfolgreich.",
+        "english": "The company was very successful last year."
+      }
+    ]
+  },
+  {
+    "id": "b2_001",
+    "word": "die Maßnahme",
+    "word_raw": "maßnahme",
+    "article": "die",
+    "plural": "Maßnahmen",
+    "pos": "Noun",
+    "level": "B2",
+    "meanings": ["measure", "precaution", "action"],
+    "synonyms": ["der Schritt", "die Vorkehrung"],
+    "examples": [
+      {
+        "german": "Die Regierung hat neue Maßnahmen gegen den Klimawandel ergriffen.",
+        "english": "The government has taken new measures against climate change."
+      }
+    ]
+  },
+  {
+    "id": "b2_002",
+    "word": "berücksichtigen",
+    "word_raw": "berücksichtigen",
+    "article": null,
+    "plural": null,
+    "pos": "Verb",
+    "level": "B2",
+    "meanings": ["to consider", "to take into account"],
+    "synonyms": ["beachten", "einbeziehen"],
+    "examples": [
+      {
+        "german": "Bei der Planung müssen wir alle möglichen Risiken berücksichtigen.",
+        "english": "When planning, we must take all possible risks into account."
+      }
+    ]
+  },
+  {
+    "id": "b2_003",
+    "word": "die Voraussetzung",
+    "word_raw": "voraussetzung",
+    "article": "die",
+    "plural": "Voraussetzungen",
+    "pos": "Noun",
+    "level": "B2",
+    "meanings": ["requirement", "prerequisite"],
+    "synonyms": ["die Bedingung"],
+    "examples": [
+      {
+        "german": "Gute Deutschkenntnisse sind eine Voraussetzung für dieses Studium.",
+        "english": "Good German language skills are a prerequisite for this degree program."
+      }
+    ]
+  },
+  {
+    "id": "b2_004",
+    "word": "ausführlich",
+    "word_raw": "ausführlich",
+    "article": null,
+    "plural": null,
+    "pos": "Adjective",
+    "level": "B2",
+    "meanings": ["detailed", "comprehensive"],
+    "synonyms": ["detailliert", "eingehend"],
+    "examples": [
+      {
+        "german": "Der Bericht beschreibt die Situation sehr ausführlich.",
+        "english": "The report describes the situation in great detail."
+      }
+    ]
+  },
+  {
+    "id": "b2_005",
+    "word": "der Zusammenhang",
+    "word_raw": "zusammenhang",
+    "article": "der",
+    "plural": "Zusammenhänge",
+    "pos": "Noun",
+    "level": "B2",
+    "meanings": ["context", "connection", "correlation"],
+    "synonyms": ["die Verbindung", "die Relation"],
+    "examples": [
+      {
+        "german": "Wir müssen das Problem im globalen Zusammenhang betrachten.",
+        "english": "We need to look at the problem in a global context."
+      }
+    ]
+  },
+  {
+    "id": "c1_001",
+    "word": "die Ambivalenz",
+    "word_raw": "ambivalenz",
+    "article": "die",
+    "plural": "Ambivalenzen",
+    "pos": "Noun",
+    "level": "C1",
+    "meanings": ["ambivalence", "conflicting feelings"],
+    "synonyms": ["die Zwiespältigkeit", "die Zerrissenheit"],
+    "examples": [
+      {
+        "german": "Er spürte eine starke Ambivalenz gegenüber seiner neuen Position.",
+        "english": "He felt a strong ambivalence towards his new position."
+      }
+    ]
+  },
+  {
+    "id": "c1_002",
+    "word": "gewährleisten",
+    "word_raw": "gewährleisten",
+    "article": null,
+    "plural": null,
+    "pos": "Verb",
+    "level": "C1",
+    "meanings": ["to ensure", "to guarantee"],
+    "synonyms": ["garantieren", "sicherstellen"],
+    "examples": [
+      {
+        "german": "Das System muss eine reibungslose Datenübertragung gewährleisten.",
+        "english": "The system must ensure seamless data transmission."
+      }
+    ]
+  },
+  {
+    "id": "c1_003",
+    "word": "die Diskrepanz",
+    "word_raw": "diskrepanz",
+    "article": "die",
+    "plural": "Diskrepanzen",
+    "pos": "Noun",
+    "level": "C1",
+    "meanings": ["discrepancy", "gap", "divergence"],
+    "synonyms": ["der Widerspruch", "die Abweichung"],
+    "examples": [
+      {
+        "german": "Es besteht eine deutliche Diskrepanz zwischen Theorie und Praxis.",
+        "english": "There is a clear discrepancy between theory and practice."
+      }
+    ]
+  },
+  {
+    "id": "c1_004",
+    "word": "inadäquat",
+    "word_raw": "inadäquat",
+    "article": null,
+    "plural": null,
+    "pos": "Adjective",
+    "level": "C1",
+    "meanings": ["inadequate", "inappropriate"],
+    "synonyms": ["unangemessen", "unzureichend"],
+    "examples": [
+      {
+        "german": "Die bisherigen Lösungsansätze erwiesen sich als völlig inadäquat.",
+        "english": "The previous approaches to finding a solution proved to be completely inadequate."
+      }
+    ]
+  },
+  {
+    "id": "c1_005",
+    "word": "der Paradigmenwechsel",
+    "word_raw": "paradigmenwechsel",
+    "article": "der",
+    "plural": "Paradigmenwechsel",
+    "pos": "Noun",
+    "level": "C1",
+    "meanings": ["paradigm shift"],
+    "synonyms": ["der Umbruch", "die Wende"],
+    "examples": [
+      {
+        "german": "Die Erfindung des Internets führte zu einem globalen Paradigmenwechsel in der Kommunikation.",
+        "english": "The invention of the internet led to a global paradigm shift in communication."
+      }
+    ]
+  }
+]
